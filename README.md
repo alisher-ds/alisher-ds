@@ -1,42 +1,24 @@
 # Alisher Tuychiyev
 
-Machine Learning Engineer, based in Qarshi, Uzbekistan. I build with Python, LLM APIs and
-retrieval-augmented generation (RAG): Telegram bots, small ML pipelines and web apps.
+Software & AI/ML Engineer based in Uzbekistan. I build production backend APIs, AI/ML workflows, and full-stack web & mobile systems with Python and TypeScript.
 
-## Featured projects
+## Featured Projects
 
-| Project | What it is | Stack | Status |
+| Project | What it is | Stack | Visibility |
 |:---|:---|:---|:---|
-| [**study-mate-bot**](https://github.com/alisher-ds/study-mate-bot) | Telegram study assistant: upload a PDF, ask questions about it, get a quiz or a summary. Answers come from retrieved chunks of the user's own documents. | Python, aiogram, ChromaDB, sentence-transformers, Groq | Working. Unit and integration tests (pytest), lint (Ruff) and CI on GitHub Actions. |
-| [**TG-BlogPost**](https://github.com/alisher-ds/TG-BlogPost) | Editorial assistant for a Telegram blog: research, drafting and a QA pass, then publishing only after explicit human approval. | TypeScript, Cloudflare Workers, D1, Gemini API | In development. Core pipeline is implemented; CI runs a type-check and automated test coverage is still limited. |
-| [**craigslist-car-price-prediction**](https://github.com/alisher-ds/craigslist-car-price-prediction) | Used-car price prediction on Craigslist listings: cleaning, feature engineering, four compared models and a Streamlit app. Best model reaches R² ≈ 0.93 on the held-out test set (`artifacts/metrics.json`). | Python, pandas, scikit-learn, LightGBM, Streamlit | Course project, complete. No CI. |
-| [**oydin-uz**](https://github.com/alisher-ds/oydin-uz) | Installable web app (PWA) for writing thoughts and connecting them on a visual map, with an optional AI chat. Live at [oydin-uz.pages.dev](https://oydin-uz.pages.dev). | JavaScript (no build step), Cloudflare Pages Functions, D1, Gemini API | Live. Unit tests, Playwright end-to-end tests, ESLint/Stylelint/Prettier in CI, security headers. |
+| **ATELIX** ([atelixapp.uz](https://atelixapp.uz)) | Two-sided custom tailoring marketplace connecting clients and tailors. Async backend APIs with JWT/Argon2 auth, escrow/payment workflows, web platform, and Android client integration. | Python, FastAPI, SQLAlchemy (Async), PostgreSQL, Alembic, TypeScript, React, Java | Private (`atelix-backend`, `atelix-web`, `atelix-android`) |
+| **GastroIntestinal AI** | B2G early gastrointestinal cancer-screening system for the Qashqadaryo province health department: offline-first nurse mobile app, risk scoring, district call-center triage, and encrypted R2 backups. | Python, Django, PostgreSQL, Redis, Huey, Expo React Native, Docker, Nginx | Private (`gastrointestinal-ai`) |
+| [**stand-in**](https://github.com/alisher-ds/stand-in) | Lunar & Martian base-analog coverage planner and geospatial data-source audit across 9 Earth candidate sites (NASA Space Apps Challenge). | Python, GeoTIFF/STAC, JavaScript, WebGL | Public |
+| [**air-instruments**](https://github.com/alisher-ds/air-instruments) | Privacy-first browser app synthesizing 4 instruments (harp, doira, theremin, piano) from real-time webcam hand tracking with zero backend. | TypeScript, Web Audio API, Hand Tracking | Public |
 
-## Other work
+## Tech Stack
 
-| Project | What it is | Stack | Status |
-|:---|:---|:---|:---|
-| [Startup-tahlilchi](https://github.com/alisher-ds/Startup-tahlilchi) | Analyses a startup idea: market, competitors, business model. | TypeScript, React, Vite, Express, Gemini API | Prototype. No README or tests yet. |
-| [imkon-ai](https://github.com/alisher-ds/imkon-ai) | Concept for discovering jobs, internships, grants and courses in Uzbekistan. | Next.js, TypeScript, Supabase | **Archived MVP.** Development is paused (see its README). |
-| [shakhrisabz-heritage](https://github.com/alisher-ds/shakhrisabz-heritage) | Static website about the Historic Centre of Shakhrisabz. [Live site](https://alisher-ds.github.io/shakhrisabz-heritage/). | HTML, CSS, JavaScript | Published. |
-| [edubot-miniapp](https://github.com/alisher-ds/edubot-miniapp) | Telegram Mini App interface for learning ML. | React, Vite, Tailwind CSS | Early prototype. |
-| [edubot-pro](https://github.com/alisher-ds/edubot-pro) | Student Telegram bot: schedule, tasks, notes, goals. Its "AI helper" is a keyword lookup, not an LLM. | Python, aiogram | Early learning project. |
+- **Languages:** Python, TypeScript, JavaScript, SQL
+- **Backend & Infrastructure:** FastAPI, Django, SQLAlchemy (Async), Alembic, PostgreSQL, Redis, Huey, Docker, Nginx
+- **AI / ML & Data:** scikit-learn, LightGBM, pandas, NumPy, ChromaDB, sentence-transformers, RAG, LLM APIs (Gemini, Claude)
+- **Frontend & Mobile:** React, Vite, Expo React Native, PWA
+- **Testing & CI:** pytest, Playwright, Ruff, ESLint, GitHub Actions
 
-## Private project
+## Connect
 
-Health-tech screening system (Django, PostgreSQL, Expo, Docker): private repository, details on request.
-
-## Technologies
-
-Used in the public repositories above:
-
-- **Python and ML:** Python, pandas, NumPy, scikit-learn, LightGBM, Streamlit
-- **LLM and RAG:** ChromaDB, sentence-transformers, Groq API, Gemini API
-- **Bots:** aiogram, Telegram Bot API
-- **Web:** TypeScript, JavaScript, React, Next.js, Vite, Express, Tailwind CSS
-- **Platforms and data:** Cloudflare Workers and Pages, D1, Supabase, SQLite
-- **Quality and CI:** pytest, Ruff, Vitest, Playwright, ESLint, GitHub Actions
-
-## Contact
-
-[GitHub](https://github.com/alisher-ds) · [Telegram](https://t.me/Alisher_Tuychiyev) · [Portfolio](https://alisher-portfolio-showcase.lovable.app)
+[GitHub](https://github.com/alisher-ds) · [LinkedIn](https://www.linkedin.com/in/alisher-tuychiyev-9aa570349) · [Telegram](https://t.me/Alisher_Tuychiyev) · [Email](mailto:alishertuuchiyev@gmail.com)
